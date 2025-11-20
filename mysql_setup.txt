@@ -1,0 +1,1 @@
+mysql -u root -proot < setup_db.sql
