@@ -182,4 +182,4 @@ cython_debug/
 
 models/
 chroma_financial_db/
-*.sql
+# *.sql
